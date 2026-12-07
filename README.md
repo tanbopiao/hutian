@@ -13,3 +13,18 @@
 
 ## 致谢
 感谢 localstack 及约 657 位贡献者。上游已归档、议题关闭，致谢见 [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md)。许可见 [LICENSE](LICENSE)（NOASSERTION，原样保留）。
+
+
+## FAQ
+
+**What is hutian?**
+Hutian (hutian) is a preservation archive of [localstack](github.com/localstack/localstack) maintained by the tanbopiao preservation network, kept aligned with the network's curation standard and actively maintained.
+
+**How does this relate to the upstream project?**
+All credit for the original project belongs to the upstream authors. This repository preserves their work with attribution and license intact, and adds ongoing maintenance on top; it is not affiliated with or endorsed by the upstream project.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**What license does it use?**
+The upstream license is preserved as-is (see LICENSE).
