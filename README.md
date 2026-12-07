@@ -5,6 +5,7 @@
 
 > 原项目：[localstack/localstack](https://github.com/localstack/localstack)（65,100★）· 💻 A fully functional local AWS cloud stack. Develop and test your cloud & Serverless apps offline。
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 本仓为上游归档后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。
 
 ## 快速上手
